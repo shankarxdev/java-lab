@@ -29,12 +29,12 @@ class Person {
 
 ## 2. Types of Constructors
 
-| Type | Description | Example |
-|------|------------|---------|
-| Default Constructor | No parameters; provided automatically if none defined | `Person() {}` |
-| Parameterized Constructor | Takes arguments to initialize objects | `Person(String name)` |
-| Overloaded Constructor | Multiple constructors with different parameters | `Person() {}`, `Person(String n) {}` |
-| Private Constructor | Constructor with `private` modifier; used in Singleton or utility classes | `private Person() {}` |
+| Type                      | Description                                                               | Example                              |
+|---------------------------|---------------------------------------------------------------------------|--------------------------------------|
+| Default Constructor       | No parameters; provided automatically if none defined                     | `Person() {}`                        |
+| Parameterized Constructor | Takes arguments to initialize objects                                     | `Person(String name)`                |
+| Overloaded Constructor    | Multiple constructors with different parameters                           | `Person() {}`, `Person(String n) {}` |
+| Private Constructor       | Constructor with `private` modifier; used in Singleton or utility classes | `private Person() {}`                |
 
 ### Example: Default & Parameterized Constructors
 ```java
@@ -157,12 +157,12 @@ class MathUtils {
 
 ## 6. Constructor vs Method
 
-| Feature | Constructor | Method |
-|---------|------------|--------|
-| Name | Must match class | Any name |
-| Return type | None | Has return type |
-| Called automatically | Yes | No |
-| Purpose | Initialize object | Perform actions |
+| Feature              | Constructor       | Method          |
+|----------------------|-------------------|-----------------|
+| Name                 | Must match class  | Any name        |
+| Return type          | None              | Has return type |
+| Called automatically | Yes               | No              |
+| Purpose              | Initialize object | Perform actions |
 
 ---
 
