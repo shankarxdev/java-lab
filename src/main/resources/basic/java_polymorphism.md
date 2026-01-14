@@ -1,4 +1,4 @@
-# Java Polymorphism – Complete Guide (Developer Ready)
+# Java Polymorphism – Complete Guide
 
 This document is a **complete guide to Java Polymorphism** for learning, notes, and practice.
 
