@@ -8,13 +8,13 @@ import lombok.extern.slf4j.Slf4j;
  * Time: 8:48 p.m.
  */
 
-
-public class Test {
-}
-
 @Slf4j
- interface Hello{
-    abstract void hello();
-    default void hello2();
+public class Test {
+    static String test = "hello";
+
+    public static void main(String[] args) {
+
+    }
 
 }
+
